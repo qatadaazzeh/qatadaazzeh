@@ -24,7 +24,7 @@ I work remotely from Amman, Jordan, and I am currently completing a B.Sc. in Com
 
 ## Beyond work
 
-I enjoy building developer tools and competing in programming contests.
+I enjoy building developer tools and competing in programming contests also Obsessed with distributed systems.
 
 ## Connect
 
